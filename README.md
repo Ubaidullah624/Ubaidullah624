@@ -1,17 +1,18 @@
-
 # Ubaidullah Ubaidullah
 
 **Mechanical Engineer | M.Sc. Digital Engineering**
 
 Mechanical Engineer and master's student at Bauhaus-Universität Weimar, combining mechanical engineering with computational methods, programming, and numerical simulation.
 
+**Portfolio:** [ubaidullah624.github.io](https://ubaidullah624.github.io/)
+
 ## Selected Engineering Projects
 
 | Project | Engineering Focus | Key Result |
 |---|---|---|
-| Automotive Control Arm | Structural optimization and fatigue analysis | 33.3% calculated mass reduction |
-| Bolted Support Assembly | Nonlinear FEM, frictional contact and bolt pretension | Preload and friction sensitivity assessment |
-| Electric Motor Mount | Modal analysis, harmonic response and structural dynamics | First natural frequency shifted from 44.09 Hz to 225.44 Hz |
+| [Automotive Control Arm](https://github.com/Ubaidullah624/Automotive-Control-Arm-FEA) | Structural optimization and fatigue analysis | 33.3% calculated mass reduction |
+| [Bolted Support Assembly](https://github.com/Ubaidullah624/Bolted-Support-Assembly) | Nonlinear FEM, frictional contact and bolt pretension | Preload and friction sensitivity assessment |
+| [Electric Motor Mount](https://github.com/Ubaidullah624/Motor-Mount-Dynamics) | Modal analysis, harmonic response and structural dynamics | First natural frequency shifted from 44.09 Hz to 225.44 Hz |
 | Transport Simulation Comparison Test Bed | Python, simulation post-processing and statistical analysis | Automated simulation comparison framework |
 
 ## Technical Skills
