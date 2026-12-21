@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**Ubaidullah624/Ubaidullah624** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ubaidullah Ubaidullah
 
-Here are some ideas to get you started:
+**Mechanical Engineer | M.Sc. Digital Engineering**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mechanical Engineer and master's student at Bauhaus-Universität Weimar, combining mechanical engineering with computational methods, programming, and numerical simulation.
+
+## Selected Engineering Projects
+
+| Project | Engineering Focus | Key Result |
+|---|---|---|
+| Automotive Control Arm | Structural optimization and fatigue analysis | 33.3% calculated mass reduction |
+| Bolted Support Assembly | Nonlinear FEM, frictional contact and bolt pretension | Preload and friction sensitivity assessment |
+| Electric Motor Mount | Modal analysis, harmonic response and structural dynamics | First natural frequency shifted from 44.09 Hz to 225.44 Hz |
+| Transport Simulation Comparison Test Bed | Python, simulation post-processing and statistical analysis | Automated simulation comparison framework |
+
+## Technical Skills
+
+- **CAE & FEM:** ANSYS Workbench, ANSYS Mechanical
+- **Simulation:** Structural analysis, nonlinear contact, fatigue, modal and harmonic analysis
+- **CAD:** SolidWorks, AutoCAD, parametric modelling
+- **Computational Tools:** Python, MATLAB, IronPython
+- **Numerical Verification:** Mesh sensitivity, parametric studies and analytical checks
+
+## Education
+
+- **M.Sc. Digital Engineering** — Bauhaus-Universität Weimar, Germany
+- **B.E. Mechanical Engineering** — Mehran University of Engineering and Technology, Pakistan
+
+## Contact
+
+- Location: Weimar, Germany
+- Email: [ubaidullahkk879@gmail.com](mailto:ubaidullahkk879@gmail.com)
+- Open to international engineering opportunities
+
